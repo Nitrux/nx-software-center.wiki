@@ -17,17 +17,17 @@
 1. The system registers the release as installed.
 1. The system notify the end of the installation process.
 
-## Release installed
+## 1. Release installed
 1. The system notify that the release is already installed
 
-## Release downloaded
+## 2. Release downloaded
 1. Then systems search the download link
 1. Then systems downloads it to "$HOME/.local/appimages/".
 1. The system notify the download progress.
 1. Then register the release as downloaded.
 
-## 1. Download error
+## 3. Download error
 1. The system notifies that there was an error with the download.
 
-## 1.  Installation error
+## 4..  Installation error
 1. The system notifies that there was an error with creation of the required files.
