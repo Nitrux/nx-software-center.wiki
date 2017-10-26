@@ -1,4 +1,4 @@
-## Filter Applications
+# Filter Applications Use Case
 ### Data
 * search string
 * application name
@@ -15,3 +15,6 @@
 
 ### 1. No search string scenario
 1. The system shows all available applications.
+
+### 1. No applications matching the search string
+1. The system shows a message about it.
