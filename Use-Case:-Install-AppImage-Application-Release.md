@@ -20,7 +20,7 @@
 ## 1. Release installed
 1. The system notify that the release is already installed
 
-## 2. Release downloaded
+## 2. Release not downloaded
 1. Then systems search the download link
 1. Then systems downloads it to "$HOME/.local/appimages/".
 1. The system notify the download progress.
