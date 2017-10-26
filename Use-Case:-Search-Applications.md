@@ -8,7 +8,7 @@
 ### Main scenario
 
 1. The user request a list of the applications available matching a given text string.
-1. The system get the available applications.
+1. The system get the available applications from the repositories.
 1. The system filter the available applications with name or description matching the given string.
 1. The system outputs the a list of the filtered applications containing the name, icon, latest version and size of every application.
 
