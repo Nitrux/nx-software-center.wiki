@@ -1,5 +1,5 @@
 ## Data
-* Application release id
+* Application Release Id
 * Installation Progress Total
 * Installation Progress Current
 * Download link
