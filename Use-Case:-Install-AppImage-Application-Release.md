@@ -1,8 +1,8 @@
 ## Data
 * Application Release Id
-* Installation Progress Total
-* Installation Progress Current
-* Download link
+* Progress Total
+* Progress Current
+* Progress String
 
 ## Main scenario
 1. The user request to install an application release by it's id.
