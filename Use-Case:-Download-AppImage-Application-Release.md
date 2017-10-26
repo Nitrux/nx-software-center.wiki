@@ -15,5 +15,8 @@
 1. The system register the release as downloaded
 1. The system notify that the download has finished.
 
+## 1. Invalid Application Release Id
+1. The system notifies that the release wasn't found.
+
 ## 1. Download error
 1. The system notifies that there was an error with the download.
