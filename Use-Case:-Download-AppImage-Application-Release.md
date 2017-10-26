@@ -8,8 +8,9 @@
 
 ## Main scenario
 1. The system check if it's registered as 
-1. The system downloads the appimage file to "$HOME/.local/appimages/" with the name "%app_id.app_release_id.AppImage".
+1. The system request to the download manager to download the Application Release Download link into "/tmp/"
 1. The system notify the download progress.
+1. The system move the downloaded file from "/tmp/" to "$HOME/.local/appimages/" with the name "%app_id.app_release_id.AppImage".
 1. The system register the the download path.
 1. The system register the release as downloaded
 1. The system notify that the download has finished.
