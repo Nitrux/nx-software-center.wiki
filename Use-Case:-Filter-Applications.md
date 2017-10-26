@@ -1,4 +1,3 @@
-# Filter Applications Use Case
 ### Data
 * search string
 * application name
