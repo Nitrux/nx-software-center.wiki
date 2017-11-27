@@ -6,6 +6,6 @@ Right now it allows to:
 * Uninstall
 * Check for updates
 
-Of:
-* AppImage
+From:
+* [AppImageHub](https://appimage.github.io/) 
 
