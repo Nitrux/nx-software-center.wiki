@@ -1,4 +1,3 @@
-## Requirements by Actor 
 1. Explorer
 
     Browses over the software listings looking for something "useful".
@@ -44,7 +43,9 @@
 
     Defines where are it's binaries.
 
-# Old Uses Cases
+
+
+### Old Requirements
 
 - list available software
 - view software description and characteristics
