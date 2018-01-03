@@ -1,4 +1,4 @@
-# Actors
+## Functionalities by actor
 1. Explorer
 
     Browses over the software listings looking for something "useful".
